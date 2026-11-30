@@ -4,6 +4,8 @@
 *Pure MoonBit, Zero-FFI, Zero-Unsafe, Zero-Dependency, Sans-I/O Implementation of IETF RFC 9420 Messaging Layer Security (MLS 1.0) & RFC 9180 HPKE*
 
 > **2026 MoonBit 年度黑客松参赛作品** · 完整覆盖 RFC 9420 群组安全协议全栈，通过 IETF `mls-implementations` 全部 11 份官方测试向量文件逐字节校验与 32 项红队对抗安全测试（`SEC-01` ~ `SEC-32`），一套代码无修改原生运行于 `wasm-gc` / `js` / `native` 三端（160 项测试 + 15 项基准，全量 `-d` 零警告）。
+>
+> 注：本项目未参加本期（十一月赛）申报与评审，仅作为历史积累持续维护。
 
 ---
 
